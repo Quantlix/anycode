@@ -54,7 +54,7 @@ The following are public contracts:
 - Declarative YAML and TOML configuration.
 - Checkpoints, durable run records, transcripts, and turn checkpoints.
 
-Read the [compatibility and versioning policy](https://quantlix.github.io/anycode/latest/reference/compatibility/) before changing one of these surfaces. A breaking change needs prior design agreement, the correct version increment, migration and rollback notes, compatibility tests, documentation, and a prominent changelog entry.
+Read the [compatibility and versioning policy](https://anycode.quantlix.com/latest/reference/compatibility/) before changing one of these surfaces. A breaking change needs prior design agreement, the correct version increment, migration and rollback notes, compatibility tests, documentation, and a prominent changelog entry.
 
 ## Run tests
 
@@ -94,7 +94,7 @@ Documentation source lives in `site_docs/` and builds with MkDocs Material. Prev
 uv run python -m mkdocs serve
 ```
 
-Every page must be registered in `mkdocs.yml`, use one clear H1, and describe current behavior. Keep `site_docs/llms.txt` current when an important page is added, renamed, or moved. The [documentation contributor guide](https://quantlix.github.io/anycode/latest/contributing/docs-guide/) covers page types, frontmatter, API reference generation, and versioned deployment.
+Every page must be registered in `mkdocs.yml`, use one clear H1, and describe current behavior. Keep `site_docs/llms.txt` current when an important page is added, renamed, or moved. The [documentation contributor guide](https://anycode.quantlix.com/latest/contributing/docs-guide/) covers page types, frontmatter, API reference generation, and versioned deployment.
 
 ## Open a pull request
 

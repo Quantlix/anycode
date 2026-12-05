@@ -49,7 +49,7 @@ Maintainers may request more information, lower the severity when required preco
 
 ## Security boundaries
 
-The public [security and threat model](https://quantlix.github.io/anycode/latest/reference/security/) defines framework controls and operator responsibilities. In particular:
+The public [security and threat model](https://anycode.quantlix.com/latest/reference/security/) defines framework controls and operator responsibilities. In particular:
 
 - Built-in policy is not an operating-system sandbox.
 - Custom Python tools and plugins execute as trusted application code.

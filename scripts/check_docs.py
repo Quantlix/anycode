@@ -30,7 +30,7 @@ LLMS_PATH = DOCS_DIR / "llms.txt"
 EXAMPLES_DIR = REPO_ROOT / "examples"
 API_INVENTORY_HTML = SITE_DIR / "reference" / "api-inventory" / "index.html"
 RUNTIME_CONTRACT_PATH = DOCS_DIR / "reference" / "runtime-contracts.md"
-DOCS_SITE_PREFIX = "https://quantlix.github.io/anycode/latest/"
+DOCS_SITE_PREFIX = "https://anycode.quantlix.com/latest/"
 DESCRIPTION_MIN_LENGTH = 150
 DESCRIPTION_MAX_LENGTH = 160
 

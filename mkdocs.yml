@@ -1,7 +1,7 @@
 site_name: AnyCode
 site_description: AnyCode is a Python framework for orchestrating multi-agent AI teams with typed tools, dependency-aware task graphs, durable execution, provider-neutral adapters, and verification gates.
 site_author: Quantlix
-site_url: https://quantlix.github.io/anycode/
+site_url: https://anycode.quantlix.com/
 repo_url: https://github.com/Quantlix/anycode
 repo_name: Quantlix/anycode
 edit_uri: edit/main/site_docs/
