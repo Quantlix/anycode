@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.10.0] - 2026-07-25
 
 Developer-experience release. **No 0.9.0 API was removed, renamed, or changed** — every
-existing program runs unchanged. See [Migrating to 0.10](https://quantlix.github.io/anycode/latest/contributing/migration-0.10/).
+existing program runs unchanged. See [Migrating to 0.10](https://anycode.quantlix.com/latest/contributing/migration-0.10/).
 
 ### Added
 

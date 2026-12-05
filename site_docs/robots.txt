@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quantlix.github.io/anycode/latest/sitemap.xml
+Sitemap: https://anycode.quantlix.com/latest/sitemap.xml

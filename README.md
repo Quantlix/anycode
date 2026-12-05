@@ -12,7 +12,7 @@
 
 > Developed and maintained by [Quantlix](https://github.com/Quantlix).
 
-> **Alpha status and production boundary:** AnyCode is under active development. Supported top-level APIs and persisted formats have explicit compatibility contracts, but pre-1.0 minor releases may require migration. Production use is workload-specific: bounded deployments are eligible only after the [production readiness checklist](https://quantlix.github.io/anycode/latest/guides/production-readiness/) passes and the operator supplies host and network isolation, identity, durable storage, secrets management, monitoring, and incident controls. Direct safety-critical, critical-infrastructure, or unrestricted irreversible use is a no-go.
+> **Alpha status and production boundary:** AnyCode is under active development. Supported top-level APIs and persisted formats have explicit compatibility contracts, but pre-1.0 minor releases may require migration. Production use is workload-specific: bounded deployments are eligible only after the [production readiness checklist](https://anycode.quantlix.com/latest/guides/production-readiness/) passes and the operator supplies host and network isolation, identity, durable storage, secrets management, monitoring, and incident controls. Direct safety-critical, critical-infrastructure, or unrestricted irreversible use is a no-go.
 
 AnyCode is a Python framework for building coordinated AI agent teams. It helps developers compose autonomous LLM agents, connect them to typed tools, schedule dependent tasks, share memory, stream output, route work across providers, and inspect long-running agent workflows with explicit lifecycle and verification data.
 
@@ -76,7 +76,7 @@ Key use cases include:
 | MCP | Connect to MCP servers, discover tools, register prefixed MCP tools, and scope MCP tools per agent |
 | Safety and control | Guardrails, token and cost budgets, output validators, turn hooks, structured output, HITL approval gates |
 | Persistence | In-memory, SQLite, Redis, vector memory, ChromaDB support, checkpoint stores, and resume support |
-| [Portable infrastructure](https://quantlix.github.io/anycode/latest/guides/portable-infrastructure/) | Pluggable durability backends, execution identity, external policy enforcement, GenAI telemetry mapping, sandbox adapters, and hosting lifecycle contracts |
+| [Portable infrastructure](https://anycode.quantlix.com/latest/guides/portable-infrastructure/) | Pluggable durability backends, execution identity, external policy enforcement, GenAI telemetry mapping, sandbox adapters, and hosting lifecycle contracts |
 | Routing and handoff | Intelligent task routing, route decision reports, handoff requests, and context-preserving handoff execution |
 | Advanced runtime | Cost reports, self-reflection, critic loops, DAG visualization, RAG memory, lifecycle states, stop reasons, and context engineering reports |
 | Verification | Built-in `ruff`, `pyright`, `pytest`, `schema`, and `regex` sensors with quality gate decisions |
@@ -86,7 +86,7 @@ Key use cases include:
 | Extension ecosystem | Typed `Plugin` bundles (tools, provider factories, sensors, hooks) registered via `engine.register_plugin()` or auto-discovered through the `anycode.plugins` entry-point group |
 | Service client | Dependency-free TypeScript preview for lifecycle, artifact, cancellation, and resumable-stream operations in Node.js 20+ and modern browsers |
 
-Operational guides cover [durability backends](https://quantlix.github.io/anycode/latest/guides/durability-backends/), [execution identity and policy](https://quantlix.github.io/anycode/latest/guides/execution-identity/), [policy-constrained model routing](https://quantlix.github.io/anycode/latest/guides/policy-routing/), [sandbox providers](https://quantlix.github.io/anycode/latest/guides/sandbox-providers/), [service hosting](https://quantlix.github.io/anycode/latest/guides/hosting-services/), and [GenAI telemetry](https://quantlix.github.io/anycode/latest/guides/genai-telemetry/).
+Operational guides cover [durability backends](https://anycode.quantlix.com/latest/guides/durability-backends/), [execution identity and policy](https://anycode.quantlix.com/latest/guides/execution-identity/), [policy-constrained model routing](https://anycode.quantlix.com/latest/guides/policy-routing/), [sandbox providers](https://anycode.quantlix.com/latest/guides/sandbox-providers/), [service hosting](https://anycode.quantlix.com/latest/guides/hosting-services/), and [GenAI telemetry](https://anycode.quantlix.com/latest/guides/genai-telemetry/).
 
 ## Architecture At A Glance
 
@@ -211,7 +211,7 @@ print(result)
 Independent tasks run concurrently; `depends_on` feeds one task's output into the next.
 Drop `tasks` and call `crew.run("some goal")` to have the first agent plan the work itself.
 `Crew` is a facade over the `AnyCode` engine, which stays public — see
-[Run a multi-agent team](https://quantlix.github.io/anycode/latest/guides/multi-agent-team/)
+[Run a multi-agent team](https://anycode.quantlix.com/latest/guides/multi-agent-team/)
 for the engine-level API.
 
 ### 5b. Compose A Workflow With Branching
@@ -229,7 +229,7 @@ print(result.state["draft"], result.path)
 ```
 
 Use a crew when the work is a dependency graph, and a workflow when you need branching,
-looping, or retry. See [Workflows](https://quantlix.github.io/anycode/latest/guides/workflows/).
+looping, or retry. See [Workflows](https://anycode.quantlix.com/latest/guides/workflows/).
 
 
 ### 6. Use YAML Or TOML Config
@@ -423,7 +423,7 @@ Required safeguards for any deployment:
 - Inject API keys from a protected secret source and keep them out of prompts, source, images, and logs.
 - Use durable idempotency plus human approval for sensitive or irreversible actions.
 - Allowlist production plugins and MCP endpoints, then enforce network egress outside the framework.
-- Review the [security and threat model](https://quantlix.github.io/anycode/latest/reference/security/) and complete the [production readiness checklist](https://quantlix.github.io/anycode/latest/guides/production-readiness/).
+- Review the [security and threat model](https://anycode.quantlix.com/latest/reference/security/) and complete the [production readiness checklist](https://anycode.quantlix.com/latest/guides/production-readiness/).
 
 Report suspected vulnerabilities through the private process in [SECURITY.md](SECURITY.md). Do not disclose vulnerability details in a public issue.
 
